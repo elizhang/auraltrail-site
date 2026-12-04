@@ -1,7 +1,7 @@
-# speechmark-site（SpeechMark 官网/隐私政策站）
+# speechmark-site（AuralTrail 官网/隐私政策站）
 
 发布到 GitHub Pages 的公开站点：隐私政策 + 支持页。
-主仓库（SpeechMark）保持 private，本仓库单独公开。
+主仓库（AuralTrail）保持 private，本仓库单独公开。
 
 ## 首次发布步骤
 
@@ -24,7 +24,7 @@
 6. 把这两个 URL 填入 App Store Connect：
    - Privacy Policy URL → `.../privacy.html`
    - Support URL → `.../speechmark-site/`（本页根）
-   - 支持邮箱 `speechmark-support@lstart.net` 已写入支持页，无需额外配置
+   - 支持邮箱 `auraltrail-support@lstart.net` 已写入支持页，无需额外配置
 
 ## 更新内容
 
