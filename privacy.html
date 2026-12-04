@@ -22,10 +22,10 @@
   <p class="muted">最后更新 / Last updated: 2026-12-04</p>
 
   <h2>中文</h2>
-  <p>SpeechMark 是一款完全在本地处理音频的应用。我们秉持"数据不离开设备"的原则：</p>
+  <p>SpeechMark 是一款完全在本地处理音频的应用：<strong>您的音频与转录内容始终留在设备上</strong>，不会上传到任何服务器。</p>
   <ul>
     <li><strong>音频与转录内容</strong>：您选择的所有媒体文件完全在设备本地处理（转写、说话人分离），<strong>不会上传到任何服务器</strong>，应用没有任何收集、追踪或分析组件。</li>
-    <li><strong>网络访问仅限模型下载</strong>：首次使用时，应用会从 HuggingFace（或备用镜像 hf-mirror.com）下载 Whisper 语音识别模型与 SpeakerKit 说话人分离模型；在 macOS 26 及以上系统使用 Apple 系统转写引擎时，相关语音识别模型资产由系统从 Apple 服务器下载。模型下载完成后缓存在应用沙盒目录中，后续使用无需再次联网。</li>
+    <li><strong>网络访问仅限模型下载</strong>：首次使用时，应用会从 HuggingFace（或备用镜像 hf-mirror.com）下载 Whisper 语音识别模型与 SpeakerKit 说话人分离模型；在 macOS 26 及以上系统使用 Apple 系统转写引擎时，相关语音识别模型资产由系统从 Apple 服务器下载。模型下载完成后缓存在应用沙盒目录中，后续使用无需再次联网。这些下载请求如同任何网页访问一样，会携带标准连接元数据（如 IP 地址）由模型托管方按其隐私政策处理；应用本身不随请求发送任何用户标识。</li>
     <li><strong>本地存储</strong>：您的设置（界面语言、所选模型、提示词等）保存在本地 UserDefaults；模型缓存保存在应用沙盒 Caches 目录；若您授权了自定义模型存储目录，该授权以 security-scoped bookmark 形式保存在本地。</li>
     <li><strong>隐私清单</strong>：应用内置 PrivacyInfo.xcprivacy 声明：无追踪（NSPrivacyTracking = false）、无数据收集类型；使用的必须理由 API 仅为文件时间戳（应用容器内文件、用户授权文件）与 UserDefaults（仅本应用可读写）。</li>
     <li><strong>权限说明</strong>：应用仅在您主动选择文件时访问媒体文件；授权目录仅用于存放模型文件。</li>
@@ -34,10 +34,10 @@
   <hr>
 
   <h2>English</h2>
-  <p>SpeechMark processes audio entirely on your device:</p>
+  <p>SpeechMark processes audio entirely on your device: <strong>your audio and transcripts always stay on the device</strong> and are never uploaded to any server.</p>
   <ul>
     <li><strong>Audio &amp; transcripts</strong>: All media files you choose are processed locally (transcription, speaker diarization). Nothing is uploaded to any server. The app contains no tracking, analytics, or advertising components.</li>
-    <li><strong>Network access is limited to model downloads</strong>: On first use, the app downloads Whisper speech-recognition models and SpeakerKit diarization models from HuggingFace (or the fallback mirror hf-mirror.com). When using the Apple system transcription engine on macOS 26 or later, speech model assets are downloaded by the system from Apple's servers. Models are cached in the app's sandbox directory; no network access is needed afterwards.</li>
+    <li><strong>Network access is limited to model downloads</strong>: On first use, the app downloads Whisper speech-recognition models and SpeakerKit diarization models from HuggingFace (or the fallback mirror hf-mirror.com). When using the Apple system transcription engine on macOS 26 or later, speech model assets are downloaded by the system from Apple's servers. Models are cached in the app's sandbox directory; no network access is needed afterwards. Like any web request, these downloads carry standard connection metadata (such as your IP address) processed by the hosting providers under their own policies; the app itself sends no user identifiers.</li>
     <li><strong>Local storage</strong>: Your settings (interface language, selected model, prompts, etc.) are stored in local UserDefaults. Model caches live in the app's sandbox Caches directory. If you authorize a custom model storage folder, that authorization is saved locally as a security-scoped bookmark.</li>
     <li><strong>Privacy manifest</strong>: The app includes a PrivacyInfo.xcprivacy declaring: no tracking (NSPrivacyTracking = false), no collected data types. The required-reason APIs used are limited to file timestamps (app container files, user-authorized files) and UserDefaults (accessible only to the app itself).</li>
     <li><strong>Permissions</strong>: The app accesses media files only when you explicitly choose them; an authorized folder is used solely for storing model files.</li>
